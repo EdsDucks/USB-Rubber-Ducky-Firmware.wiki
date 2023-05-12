@@ -1,5 +1,7 @@
 Direct copy from https://github.com/midnitesnake/USB-Rubber-Ducky/wiki/Firmware_Guide
 
+Flashing is deprecated and does not apply to the new (2022) USB Rubber Ducky or DuckyScript 3.0 - risk of damage if used.
+
 # Introduction
 A popular set of questions on the forum are:
 
